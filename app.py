@@ -15,7 +15,6 @@ def home():
 
 @app.route('/ejercicios')
 def ejercicios():
-    # Nota: También podrías proteger esta ruta si quieres que sea privada
     return render_template('ejercicios.html')
 
 # --- SISTEMA DE AUTENTICACIÓN ---
